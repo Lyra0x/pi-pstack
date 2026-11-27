@@ -56,7 +56,7 @@ This port deliberately removes Cursor-only setup and behavior:
 | `/loop`, cloud-agent resume | explicit project watchers; child Pi processes are local and fresh |
 | Cursor Team Kit skills | capability detection and project-native verification tooling |
 
-The extension requests confirmation for recognizable shell commands that push, alter pull requests, merge, deploy, mutate infrastructure, or recursively delete files. In non-interactive mode it blocks these commands. This is a guardrail, not a complete shell-security sandbox. Prompts also require explicit approval for all external or irreversible actions.
+The extension requests confirmation for recognizable shell commands that push, alter pull requests, merge, deploy, or mutate infrastructure. In non-interactive mode it blocks these commands. This is a guardrail, not a complete shell-security sandbox. Prompts also require explicit approval for all external or irreversible actions.
 
 The upstream `watch-pr` and orchestration helper scripts are retained. Their runtime requirements remain project-specific. In particular, the script package uses Bun and GitHub workflows require `gh` authentication.
 

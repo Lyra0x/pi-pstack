@@ -238,7 +238,6 @@ function knownExternalWrite(command: string): string | undefined {
     [/\b(terraform|tofu)\s+(apply|destroy)\b/, "infrastructure mutation"],
     [/\bkubectl\s+(apply|delete|rollout)\b/, "Kubernetes mutation"],
     [/\b(vercel|flyctl|railway)\s+(deploy|promote)\b/, "deployment"],
-    [/\brm\s+(-[A-Za-z]*r|--recursive)/, "recursive deletion"],
   ];
   return patterns.find(([pattern]) => pattern.test(command))?.[1];
 }
